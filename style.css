@@ -1,0 +1,37 @@
+body{
+    background-color: #fff7ed;
+    font-family: cursive;
+}
+.title{
+    background-color: #fde68a;
+    text-align: center;
+    color:#92400e;
+}
+img{
+    text-align: center;
+}
+.menu{
+    background-color: #fed7aa;
+    text-align: center;
+    font-weight: 600;
+    color:#92400e;
+}
+.card:hover{
+    background-color: #78350f;
+    color:white ;
+}
+.content{
+    background-color:white;
+}
+.content h2{
+    color:#92400e;
+}
+.change:hover{
+    background-color: #78350f;
+    color:yellow;
+}
+.end{
+    text-align: center;
+    background-color: #78350f;
+    color: white;
+}
